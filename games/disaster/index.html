@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Бюро катастроф • GAMIUS</title>
+  <style>
+    body {
+      margin: 0;
+      background: #182539;
+      height: 100dvh;
+      display: grid;
+      place-items: center;
+    }
+    main {
+      position: relative;
+      width: min(100vw, 171.428vh);
+      container-type: inline-size;
+    }
+    canvas {
+      width: 100%;
+      display: block;
+    }
+    button {
+      position: absolute;
+      cursor: pointer;
+      color: #202638;
+      font: 900 2cqw Arial;
+      background: #ffd140;
+      border: 0.32cqw solid;
+      border-radius: 1.1cqw;
+      box-shadow: 0 0.48cqw #202638;
+      left: 37%;
+      width: 26%;
+      top: 64%;
+      padding: 1.1cqw;
+    }
+    button:hover {
+      background: #ffeb80;
+    }
+    button:active {
+      transform: translateY(0.32cqw);
+    }
+    #audio {
+      left: 90.6%;
+      top: 2%;
+      width: 9%;
+      font-size: 1.2cqw;
+      padding: 0.55cqw;
+      background: white;
+    }
+    a {
+      position: absolute;
+      top: 2%;
+      left: 0.7%;
+      padding: 0.65cqw;
+      font: bold 1.24cqw Arial, sans-serif;
+      color: #202638;
+      text-decoration: none;
+      background: #fff7dd;
+      border: .3cqw solid;
+      border-radius: 1cqw;
+    }
+    a:hover { background: #ffca34; }
+  </style>
+  <main>
+    <canvas width="1200" height="700"></canvas
+    ><button id="play">Начать смену</button
+    ><button id="audio">Звук вкл.</button>
+    <a href="../../index.html">‹ Каталог</a>
+  </main>
+  <script src="matter.min.js"></script>
+  <script src="game.js"></script>
+</html>

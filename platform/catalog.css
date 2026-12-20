@@ -112,3 +112,4 @@ strong {
     aspect-ratio: auto;
   }
 }
+a:not(:only-child) .controls { margin-top: auto; }
