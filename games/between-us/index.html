@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Между нами · Gamius</title>
+  <link rel="stylesheet" href="game.css" />
+  <body>
+    <canvas></canvas>
+    <main>
+      <header>
+        <svg class="logo" viewBox="0 0 18 12">
+          <path
+            fill-rule="evenodd"
+            d="M2 1H7V2H11V1H16V3H17V6H18V11H15V10H14V9H4V10H3V11H0V6H1V3H2ZM4 3V5H2V6H4V8H5V6H7V5H5V3ZM11 6V8H13V6ZM14 3V5H16V3Z"
+          /></svg
+        ><a href="../../index.html" title="Вернуться в каталог">GAMIUS</a
+        ><i style="flex: 1"></i>
+        <button id="sound" title="Звук">
+          <svg viewBox="0 0 24 24">
+            <path d="M2 9H6L12 4V20L6 15H2Z" />
+            <path
+              id="waves"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              d="M15 8Q19 12 15 16M18 4Q26 12 18 20"
+            />
+          </svg>
+        </button>
+        <button id="full" title="На весь экран">
+          <svg viewBox="0 0 24 24">
+            <path
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"
+            />
+          </svg>
+        </button>
+      </header>
+      <section id="titleBox">
+        <small>✦　 КООПЕРАТИВ НА ДВОИХ　 ✦</small>
+        <h1>Между нами</h1>
+      </section>
+      <footer id="menu">
+        <button class="play" id="play">▶　Играть</button
+        ><button id="help">Как играть?</button
+        ><a href="../../index.html" style="color: #dccfff; font-size: 14px"
+          >К каталогу</a
+        >
+      </footer>
+      <div hidden id="hud"></div>
+      <div hidden id="bar">
+        W A S D　 ·　 Q — якорь　　 |　　 Esc — пауза　　 |　　 Стрелки　 ·　
+        Enter — якорь
+      </div>
+      <dialog id="panel"></dialog>
+    </main>
+    <script src="physics.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

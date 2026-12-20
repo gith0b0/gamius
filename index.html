@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GAMIUS · Игры на двоих</title>
+    <link rel="stylesheet" href="platform/catalog.css" />
+    <script defer src="platform/games.js"></script>
+    <script defer src="platform/catalog.js"></script>
+  </head>
+  <body>
+    <header>
+      <svg
+        width="38"
+        height="30"
+        viewBox="0 0 18 12"
+        fill="#c1abff"
+        aria-hidden="true"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M2 1H7V2H11V1H16V3H17V6H18V11H15V10H14V9H4V10H3V11H0V6H1V3H2ZM4 3V5H2V6H4V8H5V6H7V5H5V3ZM11 6V8H13V6ZM14 3V5H16V3Z"
+        /></svg
+      >GAMIUS
+    </header>
+    <main>
+      <h1>Игры на двоих</h1>
+      <div id="games"></div>
+      <template id="card">
+        <a>
+          <img alt="" />
+          <div class="details">
+            <small></small>
+            <h2></h2>
+            <p></p>
+            <div class="controls"></div>
+            <strong>▶　Играть</strong>
+          </div>
+        </a>
+      </template>
+    </main>
+  </body>
+</html>
