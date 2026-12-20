@@ -29,7 +29,7 @@ h1 {
 }
 #games {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 315px), 1fr));
   gap: 26px;
   padding-bottom: 60px;
 }
@@ -113,3 +113,9 @@ strong {
   }
 }
 a:not(:only-child) .controls { margin-top: auto; }
+@media (min-width: 1110px) {
+  .details { padding: 22px; }
+  h2 { font-size: 32px; }
+  kbd { font-size: 12px; }
+  p { font-size: 16px; }
+}
